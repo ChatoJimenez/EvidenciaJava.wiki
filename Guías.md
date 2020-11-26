@@ -22,7 +22,7 @@ Para este procedimiento, es necesario contar con el **archivo ejecutable .JAR**,
 Para el proceso de creación de un ejecutable JAR, se necesita tener acceso a un IDE. En el procedimiento que describiré, se utilizó NetBeans, pero supongo el proceso debe ser similar en otros IDEs.
 
 ### **Pasos:**
-1. Abrir el proyecto en NetBeans, como en el **paso 3** de la [ejecución por IDE](https://github.com/ChatoJimenez/EvidenciaJava/wiki/Guías#utilizar-la-consola).
+1. Abrir el proyecto en NetBeans, como en el **paso 3** de la [ejecución por IDE](https://github.com/ChatoJimenez/EvidenciaJava/wiki/Gu%C3%ADas#utilizar-un-ide).
 2. En el menú de "**Projects**" (usualmente se encuentra como un sidebar del lado izquierdo), da click derecho y selecciona la opción "**Properties**". 
 3. Se abrirá una ventana con la configuración del proyecto. Seleccionar la opción "**Compiling**" dentro del apartado "**Build**" y asegurarse de que los primeros 5 checkboxes estén palomeados (si uno, o todos no se encuentran palomeados, dar clic sobre el checkbox correspondiente). 
 4. Seleccionar la opción "**Packaging**" dentro de "**Build**" y asegurarse que los cuatro primeros checkboxes se encuentren palomeados. 
