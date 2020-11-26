@@ -12,7 +12,7 @@ Una vez descargado o clonado el proyecto se puede ejecutar el programa de dos ma
 5. Ya con el proyecto abierto en NetBeans, se selecciona el botón con el ícono de reproducción (**Run**) para correr el programa. Entonces se despliegará el resultado en la consola integrada de NetBeans.
 
 ### **Utilizar la consola:** 
-Para este procedimiento, es necesario contar con el **archivo ejecutable .JAR**, de lo contrario no servirá. (Para ver el proceso de cómo crear un ejecutable [haz click aquí](https://github.com/ChatoJimenez/EvidenciaJava/wiki/_new#c%C3%B3mo-crear-un-archivo-jar-ejecutable).)
+Para este procedimiento, es necesario contar con el **archivo ejecutable .JAR**, de lo contrario no servirá. (Para ver el proceso de cómo crear un ejecutable [haz click aquí](https://github.com/ChatoJimenez/EvidenciaJava/wiki/Gu%C3%ADas#c%C3%B3mo-crear-un-archivo-jar-ejecutable).)
 1. Descomprimir el proyecto. (Hay que saber en qué ubicación lo estamos descomprimiendo para futuros pasos).
 2. Abrir la consola (**Símbolo del sistema**).
 3. Dirigirnos a la ruta en que está el ejecutable (en la carpeta "**dist**" del proyecto), por medio de comandos (**cd Tu ruta/dist**).
